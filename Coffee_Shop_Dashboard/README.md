@@ -7,7 +7,9 @@ An interactive dashboard designed to analyze coffee shop sales performance, reve
 
 ## Dashboard Preview
 
-![Coffee Shop Dashboard](images/coffee-shop-dashboard.png)
+## Dashboard Preview
+
+![Coffee Shop Dashboard](./images/coffee-shop-dashboard.png)
 
 ## Key Analysis
 
